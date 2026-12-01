@@ -1,0 +1,11 @@
+name = "stevens-trucks"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://trucks.stevensauto.com,https://stevens-trucks.pages.dev"
+PROVIDER_NAME = "OCM Digital - Section 179 LP"
+VENDOR_NAME = "Stevens Ford"
+
+# Secrets: npx wrangler pages secret put NAME --project-name stevens-trucks
+# DRIVECENTRIC_ADF_EMAIL, POSTMARK_TOKEN, FROM_EMAIL, NOTIFY_EMAIL (optional)

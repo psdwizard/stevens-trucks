@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Section 179 Work Trucks &amp; Vans | Stevens Ford, Milford CT</title>
+<meta name="description" content="Get a free quote on a new Ford Super Duty or Transit from Stevens Ford in Milford, CT. Eligible business vehicles over 6,000 lbs in service by December 31 may be written off this year.">
+<link rel="canonical" href="https://trucks.stevensauto.com/section-179/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain-spoken commercial sales desk; urgent but compliant.
+   IDEA: a year-end work-truck offer page from Stevens Ford's commercial department.
+   PICTURE: real Stevens inventory photography; the savings calculator is the hero of the tax section.
+   COLOUR and TYPE: Stevens red #C32838, logo navy #23335A, Ford Pro blue accents, green for the free-quote action; Jost (Futura-style).
+   LAYOUT: deadline bar, header with logos and quote action, hero (A/B: photo or form on the right third), tax calculator, vehicles, financing, why us, quote, footer. */
+:root{color-scheme:light;--navy:#23335a;--navy2:#2f4677;--red:#c32838;--red-h:#a01f2d;--green:#1f7a3d;--green-h:#18632f;--bg:#f4f6fa;--panel:#fff;--ink:#12172b;--mute:#4b5574;--line:#dde2ec;--err:#b3261e}
+:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Jost,"Futura PT",Futura,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0;font-weight:700}
+h2{font-size:clamp(30px,4vw,42px);color:var(--navy);letter-spacing:-.3px}h3{font-size:22px;color:var(--navy);font-weight:600}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(44px,6vw,80px) max(5vw,18px)}
+.lead{color:var(--mute);max-width:44em;margin:12px 0 0;font-size:17.5px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 24px;border-radius:14px;font:500 17px Jost,Futura,system-ui,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .15s;white-space:nowrap}
+.btn:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #f2a5ad;outline-offset:2px}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-h)}
+.btn-green{background:var(--green);color:#fff}.btn-green:hover{background:var(--green-h)}
+.btn-ghost{border-color:#ffffffb3;color:#fff}.btn-ghost:hover{background:#ffffff14}
+.btn-line{border-color:var(--navy);color:var(--navy);background:#fff}.btn-line:hover{background:#eef1f7}
+.btn-sm{min-height:44px;padding:8px 18px;font-size:16px;border-radius:12px}
+
+.deadline{background:var(--red);color:#fff;text-align:center;font-size:15px;padding:8px 16px;font-weight:500}
+.deadline b{font-weight:700}
+
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid #e3e6ee;box-shadow:0 2px 10px #23335a14;padding:0 max(5vw,18px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+.logos{display:flex;align-items:center;gap:16px;text-decoration:none}
+.logos img{display:block;height:64px;width:auto}
+.logos .fordpro{height:34px;padding-left:16px;border-left:1px solid #d5d9e4}
+.hdr-right{display:flex;align-items:center;gap:10px}
+.es{font-size:14px;font-weight:600;color:var(--navy);background:#eef1f7;border-radius:999px;padding:6px 12px;white-space:nowrap}
+.hdr-text{color:var(--navy);font-weight:600;text-decoration:none;font-size:16px;padding:10px 8px;white-space:nowrap}
+
+.hero{background:linear-gradient(160deg,var(--navy2),var(--navy) 62%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center}
+.kicker{display:inline-block;font-weight:600;font-size:14.5px;background:#ffffff1a;border:1px solid #ffffff33;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,5.2vw,62px);letter-spacing:-.6px}
+.hero .sub{font-size:clamp(17px,1.6vw,19.5px);opacity:.93;margin:18px 0 26px;max-width:34em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.perks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:9px;font-size:16.5px}
+.perks li{position:relative;padding-left:30px}
+.perks li::before{content:"";position:absolute;left:0;top:.3em;width:19px;height:19px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.perks b{font-weight:600}
+.photo{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -28px #0009;aspect-ratio:4/3;background:var(--navy2)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+.trust{background:#fff;border-bottom:1px solid var(--line);padding:16px max(5vw,18px)}
+.trust ul{list-style:none;margin:0 auto;padding:0;max-width:1200px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-weight:600;color:var(--navy);font-size:15.5px}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+
+.tax{background:#fff}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);margin-top:30px;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -30px #23335a66}
+.cin{padding:clamp(22px,3vw,34px);display:grid;gap:10px;align-content:start;background:var(--bg)}
+.cin h3{margin-bottom:4px}
+.cin label{font-weight:600;font-size:15px;margin-top:6px}
+.rates{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.rates input{position:absolute;opacity:0;width:1px;height:1px}
+.rates label{margin:0;border:1.5px solid var(--line);background:#fff;border-radius:10px;min-height:46px;display:flex;align-items:center;justify-content:center;font-weight:600;cursor:pointer}
+.rates input:checked+label{border-color:var(--navy);background:var(--navy);color:#fff}
+.rates input:focus-visible+label{outline:3px solid #f2a5ad;outline-offset:2px}
+.cin .hint{font-size:14px;color:var(--mute);margin:0}
+.cout{background:var(--navy);color:#fff;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:6px;justify-content:center}
+.cout span{font-size:16px;opacity:.85}
+.cout strong{font-size:clamp(44px,6vw,66px);line-height:1;font-weight:700;font-variant-numeric:tabular-nums}
+.cout p{margin:4px 0 14px;font-size:17px}.cout p b{font-variant-numeric:tabular-nums}
+.cout .btn{align-self:flex-start}
+.blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.block{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--bg)}
+.block h3{font-size:20px;margin-bottom:8px}
+.block p{margin:0;color:var(--mute);font-size:16px}
+
+input,select{width:100%;font:16px Jost,Futura,system-ui,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:12px;min-height:48px}
+
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .art{aspect-ratio:16/10;overflow:hidden;background:#dde1ea}
+.card .art img{width:100%;height:100%;object-fit:cover;display:block}
+.card .body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card p{margin:0;color:var(--mute)}
+.card ul{margin:0;padding-left:20px;color:var(--mute)}.card li{margin:3px 0}
+.card .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+
+.fin{background:var(--navy);color:#fff}
+.fin h2{color:#fff}.fin .lead{color:#d9e0f0}
+.fin-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.fin-grid div{background:#ffffff12;border:1px solid #ffffff26;border-radius:14px;padding:22px}
+.fin-grid h3{color:#fff;font-size:20px;margin-bottom:8px}.fin-grid p{margin:0;color:#d9e0f0;font-size:16px}
+.fin .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+.rule{width:72px;height:4px;background:var(--red);border-radius:2px;margin:16px 0 0}
+.proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.proof div{background:var(--navy);color:#fff;padding:20px;border-radius:14px}
+.proof b{display:block;font-size:19px;line-height:1.15;margin-bottom:6px;font-weight:600}
+.proof span{font-size:15px;opacity:.85}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:18px}
+.why a{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;transition:border-color .15s}
+.why a:hover{border-color:var(--red)}
+.why b{display:block;font-size:19px;color:var(--navy);margin-bottom:6px;font-weight:600}
+.why span{color:var(--mute);font-size:15.5px}.why i{display:block;font-style:normal;color:var(--red);font-weight:600;margin-top:10px;font-size:15px}
+
+.reviews{background:#fff}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.rv figure{margin:0;border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--bg);display:flex;flex-direction:column;gap:10px}
+.rv .stars{color:#f5a623;letter-spacing:2px;font-size:18px}
+.rv blockquote{margin:0;font-size:16.5px}.rv figcaption{color:var(--mute);font-size:15px}
+
+.quote{background:linear-gradient(180deg,var(--bg),#e6ebf5)}
+.qgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.contact{margin-top:22px;display:grid;gap:12px}
+.contact div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.contact small{display:block;color:var(--mute);font-size:14px}.contact strong{font-size:18px}
+.formcard{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,30px);box-shadow:0 24px 50px -28px #0b143066}
+.formcard h3{font-size:24px;margin-bottom:4px}.formcard .fsub{margin:0 0 16px;color:var(--mute);font-size:15.5px}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.full{grid-column:1/-1}
+.f label,.seglbl{display:block;font-weight:600;font-size:15px;margin-bottom:6px}.req{color:var(--err)}
+.bad input{border-color:var(--err);background:#fff5f4}.msg{display:none;color:var(--err);font-size:14px;margin-top:5px}.bad .msg{display:block}
+.seg{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}
+.seg label{margin:0;border:1.5px solid var(--line);border-radius:10px;min-height:48px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;cursor:pointer;padding:6px;background:#fff}
+.seg input:checked+label{border-color:var(--red);background:#fdeef0;color:var(--red)}
+.seg input:focus-visible+label{outline:3px solid #f2a5ad;outline-offset:2px}
+.consent{font-size:13px;color:var(--mute);margin:14px 0}
+.submit{width:100%}.submit[disabled]{opacity:.7;cursor:progress}
+.ferr{background:#fdeef0;color:var(--err);border:1px solid currentColor;border-radius:10px;padding:12px 14px;font-size:15px;margin:0 0 14px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.done{display:none;text-align:center;padding:20px 6px}.done h3{margin:10px 0}
+.demo-tag{display:inline-block;background:#ffd84d;color:#1a1600;font-size:12px;font-weight:700;padding:2px 7px;border-radius:4px;margin-left:6px}
+.demo-bar{background:#ffd84d;color:#1a1600;font-size:14px;text-align:center;padding:6px 12px}
+
+.final{background:var(--red);color:#fff;text-align:center}
+.final h2{color:#fff}.final p{opacity:.92;margin:12px auto 24px;max-width:36em;font-size:17.5px}
+.final .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.final .btn-white{background:#fff;color:var(--red)}.final .btn-white:hover{background:#fbe9eb}
+
+footer{background:#1a2646;color:#c9d2ea;font-size:13.5px;padding:36px max(5vw,18px)}
+footer .wrap{display:grid;gap:12px}
+.flogos{display:flex;align-items:center;gap:14px;background:#fff;border-radius:12px;padding:10px 14px;justify-self:start}
+.flogos img{height:44px;width:auto;display:block}
+footer strong{color:#fff;font-size:15px}
+footer a{color:#fff}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -6px 20px #23335a2e}
+.mbar .btn{flex:1;min-height:48px;font-size:16px;padding:8px}
+.mbar .btn-line{flex:.55}
+
+/* A/B: variant B puts the quote form in the hero's right third */
+.ab-b .photo{display:none}
+.ab-b #quoteSection{display:none}
+
+@media(max-width:980px){.proof,.why{grid-template-columns:repeat(2,minmax(0,1fr))}.fin-grid,.rv,.blocks{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.hero .wrap,.qgrid,.calc{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.hdr-text,.es{display:none}.logos .fordpro{display:none}}
+@media(max-width:600px){
+  .mbar{display:flex}footer{padding-bottom:100px}
+  .logos img{height:48px}.hdr-right .btn{min-height:40px;padding:6px 12px;font-size:15px}
+  .hero .ctas .btn{width:100%}.kicker{font-size:13px}
+  .rates{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.rates label{font-size:14px}
+  .fgrid{grid-template-columns:minmax(0,1fr)}.proof,.why{grid-template-columns:minmax(0,1fr)}
+  .trust ul{justify-content:flex-start}.cout .btn,.fin .ctas .btn,.card .row .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar" id="demoBar" hidden>Preview: the quote form does not send real leads yet.</div>
+<div class="deadline" id="deadline" hidden><b id="daysLeft">30 days</b> left to put a work truck in service for 2026 tax savings</div>
+
+<header>
+  <div class="wrap">
+    <a class="logos" href="#top" aria-label="Stevens Ford of Milford, Ford Pro Commercial Vehicle Center">
+      <img src="/img/stevens-ford-logo.png" alt="Stevens Ford of Milford" width="900" height="284">
+      <img class="fordpro" src="/img/ford-pro-logo.png" alt="Ford Pro" onerror="this.remove()">
+    </a>
+    <div class="hdr-right">
+      <span class="es">Hablamos Español</span>
+      <a class="hdr-text" href="sms:+12036938374" data-track="text_click" data-loc="header">Text Us</a>
+      <a class="btn btn-red btn-sm" href="#quote" data-track="cta_click" data-loc="header">Get a Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="kicker">Ford Pro Commercial Vehicle Center, Milford CT</span>
+      <h1>Write Off Your Next Work Truck This Year</h1>
+      <p class="sub">New Ford Super Duty trucks and Transit vans over 6,000 lbs that are in service by December 31 may be written off on your 2026 taxes, even when you finance.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="#quote" data-track="cta_click" data-loc="hero_primary">Get a Free Quote</a>
+        <a class="btn btn-ghost" href="https://commercial.stevensautogroup.com/VehicleSearch?filters=Chassis.Condition:New" data-track="inventory_click" data-loc="hero">View Inventory</a>
+      </div>
+      <ul class="perks">
+        <li><b>Deduct up to 100%</b> of the purchase price in 2026</li>
+        <li><b>Finance it</b> and still deduct the full price this year</li>
+        <li><b>0% APR</b> on select models for qualified buyers</li>
+      </ul>
+    </div>
+    <div class="hero-right" id="heroRight">
+      <figure class="photo"><img src="/img/hero-f350-dump-1600.jpg" srcset="/img/hero-f350-dump-900.jpg 900w, /img/hero-f350-dump-1600.jpg 1600w" sizes="(max-width:860px) 92vw, 560px" width="1600" height="1200" alt="New Ford F-350 Super Duty with a dump body at Stevens Ford in Milford, CT" fetchpriority="high"></figure>
+    </div>
+  </div>
+</section>
+
+<div class="trust"><ul>
+  <li>Largest commercial truck &amp; van dealer in CT</li>
+  <li>Ford Pro Commercial Vehicle Center</li>
+  <li>Family owned since 1955</li>
+  <li>Hablamos Español</li>
+</ul></div>
+
+<section class="band tax" id="section-179">
+  <div class="wrap">
+    <h2>How much could you write off?</h2>
+    <p class="lead">Section 179 and 100% bonus depreciation may let your business deduct the full cost of a qualifying work truck or van in the year you put it to work, instead of over several years.</p>
+    <div class="calc">
+      <div class="cin">
+        <h3>Estimate your savings</h3>
+        <label for="cPrice">Vehicle price</label>
+        <input id="cPrice" inputmode="numeric" value="$75,000" autocomplete="off">
+        <span class="seglbl" id="rateLbl" style="margin-top:6px">Your combined tax rate</span>
+        <div class="rates" role="radiogroup" aria-labelledby="rateLbl">
+          <input type="radio" name="rate" id="r30" value="0.30"><label for="r30">30%</label>
+          <input type="radio" name="rate" id="r32" value="0.32"><label for="r32">32%</label>
+          <input type="radio" name="rate" id="r35" value="0.35" checked><label for="r35">35%</label>
+          <input type="radio" name="rate" id="r37" value="0.37"><label for="r37">37%</label>
+          <input type="radio" name="rate" id="r40" value="0.40"><label for="r40">40%</label>
+        </div>
+        <p class="hint">Federal plus state. Your accountant can tell you your exact rate.</p>
+      </div>
+      <div class="cout" aria-live="polite">
+        <span>Estimated tax savings</span>
+        <strong id="cSave">$26,250</strong>
+        <p>Effective cost of the truck: <b id="cNet">$48,750</b></p>
+        <a class="btn btn-green" href="#quote" data-track="cta_click" data-loc="calculator">Get a Free Quote</a>
+      </div>
+    </div>
+    <div class="blocks">
+      <div class="block"><h3>A deduction, not a credit</h3><p>The write-off lowers your taxable income, so your savings depend on your tax rate, as the calculator shows.</p></div>
+      <div class="block"><h3>Financing still counts</h3><p>Finance the truck and you can still deduct the full price this year while you pay for it over time.</p></div>
+      <div class="block"><h3>What matters</h3><p>The vehicle has to be over 6,000 lbs gross vehicle weight and purchased and in service by December 31.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="vehicles">
+  <div class="wrap">
+    <h2>Work-ready trucks and vans in stock</h2>
+    <p class="lead">Tell us what you need and our commercial team will send options, availability and pricing.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="art"><img src="/img/superduty-f550-stevens-800.jpg" srcset="/img/superduty-f550-stevens-640.jpg 640w, /img/superduty-f550-stevens-800.jpg 800w" sizes="(max-width:860px) 92vw, 580px" width="800" height="600" loading="lazy" alt="New Ford F-550 Super Duty chassis cab at Stevens Ford in Milford, CT"></div>
+        <div class="body">
+          <h3>New Ford Super Duty Trucks</h3>
+          <p>F-250 through F-650 for contractors, landscapers, plow operators and fleets that tow, haul and upfit.</p>
+          <ul><li>Pickup and chassis cab configurations</li><li>Service body, dump and plow upfits</li><li>Help matching weight and payload to the job</li></ul>
+          <div class="row">
+            <button class="btn btn-red btn-sm" type="button" data-interest="Super Duty">Get a Free Quote</button>
+            <a class="btn btn-line btn-sm" href="https://commercial.stevensautogroup.com/VehicleSearch?filters=Chassis.Model:F-250,F-350,F-450,F-550,F-600,F-650" data-track="inventory_click" data-loc="superduty_card">View Super Duty Inventory</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="art"><img src="/img/transit-350-cargo-1000.jpg" srcset="/img/transit-350-cargo-640.jpg 640w, /img/transit-350-cargo-1000.jpg 1000w" sizes="(max-width:860px) 92vw, 580px" width="1000" height="750" loading="lazy" alt="New Ford Transit 350 high-roof cargo van at Stevens Ford in Milford, CT"></div>
+        <div class="body">
+          <h3>New Ford Transit Vans</h3>
+          <p>Cargo vans for trades, delivery and service businesses, in the roof heights and lengths your crew needs.</p>
+          <ul><li>Low, medium and high-roof cargo vans</li><li>Shelving, ladder rack and interior upfits</li><li>Help choosing the right length and wheelbase</li></ul>
+          <div class="row">
+            <button class="btn btn-red btn-sm" type="button" data-interest="Transit">Get a Free Quote</button>
+            <a class="btn btn-line btn-sm" href="https://commercial.stevensautogroup.com/VehicleSearch?filters=Chassis.Model:E-Transit+350,Transit+150,Transit+250,Transit+350,Transit+350+HD,Transit+Connect" data-track="inventory_click" data-loc="transit_card">View Transit Inventory</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band fin" id="financing">
+  <div class="wrap">
+    <h2>Finance it with Ford Pro FinSimple</h2>
+    <p class="lead">Ford Pro FinSimple is Ford Credit's commercial financing. Pay over time and keep your cash working while you take the write-off this year.</p>
+    <div class="fin-grid">
+      <div><h3>Commercial Line of Credit</h3><p>One application lets you finance or lease vehicles throughout the year, so you can add trucks as the work comes in.</p></div>
+      <div><h3>Financing and leasing</h3><p>Commercial installment financing and lease options, including financing for upfits and specialty equipment.</p></div>
+      <div><h3>0% APR on select models</h3><p>Ford Credit offers 0% APR on select new models for qualified buyers. Ask us which trucks and vans qualify right now.</p></div>
+    </div>
+    <div class="ctas">
+      <a class="btn btn-red" href="/financing/" data-track="cta_click" data-loc="financing_learn">Explore Commercial Financing</a>
+      <a class="btn btn-ghost" href="https://commercial-application.ford.com/dealer/89307" data-track="credit_app_click" data-loc="financing">Apply for Commercial Credit</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="why">
+  <div class="wrap">
+    <h2>Why work with Stevens Ford</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="lead">Family owned for three generations and built on trust since 1955, Stevens Ford is a Ford Pro Commercial Vehicle Center serving fleets, businesses and municipalities across Connecticut.</p>
+    <div class="proof">
+      <div><b>Largest commercial truck &amp; van dealer in CT</b><span>Wide selection of work-ready Ford trucks and vans</span></div>
+      <div><b>Ford President's Award</b><span>Plus the Ford Credit Partners in Quality Award</span></div>
+      <div><b>One-stop shop</b><span>Sales, commercial financing, service and fleet management</span></div>
+      <div><b>Hablamos Español</b><span>Bilingual team for buying and maintaining your vehicles</span></div>
+    </div>
+    <div class="why">
+      <a href="https://commercial.stevensautogroup.com/p/fleet-management" data-track="resource_click" data-loc="fleet"><b>Fleet management</b><span>Ford Pro tools and support for businesses running more than one vehicle.</span><i>Fleet services →</i></a>
+      <a href="https://commercial.stevensautogroup.com/p/landscapers-and-dump-trucks-in-milford-ct" data-track="resource_click" data-loc="dump_upfits"><b>Dump trucks &amp; upfits</b><span>Work-ready dump, landscape and service bodies on Super Duty chassis.</span><i>See upfits →</i></a>
+      <a href="/financing/" data-track="resource_click" data-loc="financing"><b>Commercial financing</b><span>Ford Pro FinSimple lines of credit, financing and leasing.</span><i>Financing options →</i></a>
+      <a href="https://commercial.stevensautogroup.com/p/commercial-service-and-parts-in-milford-connecticut" data-track="resource_click" data-loc="service"><b>Commercial service</b><span>Service and parts to keep your trucks and vans on the job.</span><i>Service &amp; parts →</i></a>
+    </div>
+  </div>
+</section>
+
+<section class="band reviews" id="reviews" hidden>
+  <div class="wrap">
+    <h2>What our customers say</h2>
+    <div class="rv" id="rvList"></div>
+  </div>
+</section>
+
+<section class="band quote" id="quoteSection">
+  <div class="wrap qgrid">
+    <div class="qinfo">
+      <h2>Get a free quote on your next work vehicle</h2>
+      <p class="lead">A member of our commercial sales team will reach out with options and pricing. Free, with no obligation.</p>
+      <div class="contact">
+        <div><small>Commercial sales</small><strong><a href="tel:+12036938374" data-track="call_click" data-loc="quote_sidebar">(203) 693-8374</a></strong></div>
+        <div><small>Visit</small><strong>717 Bridgeport Ave, Milford, CT 06460</strong></div>
+      </div>
+    </div>
+    <div class="formcard" id="quote">
+      <form id="leadForm" novalidate>
+        <div id="formFields">
+          <h3>Get a Free Quote</h3>
+          <p class="fsub">Takes about a minute. We'll reply with options and pricing.</p>
+          <div class="fgrid">
+            <div class="f full" data-f="name"><label for="name">Full name <span class="req">*</span></label><input id="name" name="name" autocomplete="name"><div class="msg">Please enter your full name.</div></div>
+            <div class="f" data-f="email"><label for="email">Email <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" inputmode="email"><div class="msg">Enter a valid email address.</div></div>
+            <div class="f" data-f="phone"><label for="phone">Phone <span class="req">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(203) 555-0123"><div class="msg">Enter a 10-digit phone number.</div></div>
+            <div class="f full">
+              <span class="seglbl" id="intLbl">Vehicle interest</span>
+              <div class="seg" role="radiogroup" aria-labelledby="intLbl">
+                <input type="radio" name="interest" id="i-sd" value="Super Duty"><label for="i-sd">Super Duty</label>
+                <input type="radio" name="interest" id="i-tr" value="Transit"><label for="i-tr">Transit</label>
+                <input type="radio" name="interest" id="i-ns" value="Not Sure" checked><label for="i-ns">Not sure</label>
+              </div>
+            </div>
+          </div>
+          <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="gclid"><input type="hidden" name="ab_variant">
+          <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+          <p class="consent">By submitting, you agree that Stevens Ford may contact you by phone, text or email about your inquiry. Message and data rates may apply. Opt out anytime. See our <a href="https://www.stevensfordmilford.com/privacy.htm">privacy policy</a>.</p>
+          <div class="ferr" id="ferr" role="alert" hidden>We couldn't send your request. Please try again, or call (203) 693-8374.</div>
+          <button class="btn btn-red submit" type="submit" id="submitBtn"><span id="submitLbl">Get My Free Quote</span><span class="demo-tag" id="demoTag" hidden>DEMO</span></button>
+        </div>
+        <div class="done" id="done" role="status" aria-live="polite" tabindex="-1">
+          <h3>Thanks, <span id="doneName"></span>!</h3>
+          <p id="doneMsg" style="color:var(--mute);margin:0"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <h2>Don't miss the December 31 deadline</h2>
+    <p>Get a free quote on a new Super Duty or Transit today, or talk with our commercial team about your year-end plans.</p>
+    <div class="ctas">
+      <a class="btn btn-white" href="#quote" data-track="cta_click" data-loc="final">Get a Free Quote</a>
+      <a class="btn btn-ghost" href="tel:+12036938374" data-track="call_click" data-loc="final">Call (203) 693-8374</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="flogos"><img src="/img/stevens-ford-logo.png" alt="Stevens Ford of Milford" width="900" height="284"><img src="/img/ford-pro-logo.png" alt="Ford Pro" onerror="this.remove()"></div>
+    <strong>Stevens Ford · 717 Bridgeport Ave, Milford, CT 06460 · <a href="tel:+12036938374">(203) 693-8374</a></strong>
+    <span>Tax information: Section 179 and bonus depreciation are deductions, not credits. Eligibility and amounts depend on your business, the vehicle's weight and use (including more than 50% business use), when it is placed in service, and applicable law. Calculator results are estimates for illustration only and assume the full price qualifies and your business has enough taxable income. Stevens Ford does not provide tax advice; consult your tax professional.</span>
+    <span>Financing: Ford Pro FinSimple and 0% APR offers are provided by Ford Credit to qualified buyers on select models, with limited terms and end dates, and may not be combinable with other offers. Commercial Line of Credit subject to initial approval, ongoing eligibility and periodic reviews.</span>
+    <span>Photos show vehicles from Stevens Ford commercial inventory; availability changes daily. <a href="https://www.stevensfordmilford.com/privacy.htm">Privacy policy</a></span>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-red" href="#quote" data-track="cta_click" data-loc="mobile_bar">Get a Free Quote</a>
+  <a class="btn btn-line" href="tel:+12036938374" data-track="call_click" data-loc="mobile_bar">Call</a>
+  <a class="btn btn-line" href="sms:+12036938374" data-track="text_click" data-loc="mobile_bar">Text</a>
+</div>
+
+<script>
+{
+  const CONFIG = {
+    endpoint: '/api/lead',          // '' = preview mode, nothing is sent
+    leadSource: 'Section 179 LP',
+    gtmId: '',                          // e.g. 'GTM-XXXXXXX', confirm with Stevens
+    adsSendTo: '',                      // optional direct Google Ads conversion
+    abTest: true,                       // hero right third: 'a' = photo, 'b' = quote form
+    deadline: new Date(2026, 11, 31, 23, 59, 59),
+    reviews: []                         // [{name:'', text:'', rating:5}] real reviews only
+  };
+  const DEMO = !CONFIG.endpoint;
+  window.dataLayer = window.dataLayer || [];
+  if (CONFIG.gtmId) { window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'}); const g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtm.js?id=' + CONFIG.gtmId; document.head.appendChild(g); }
+  const $ = id => document.getElementById(id);
+  const qs = new URLSearchParams(location.search);
+  const store = { get(k){ try { return sessionStorage.getItem(k) || localStorage.getItem(k); } catch(e){ return null; } }, set(k,v,persist){ try { (persist ? localStorage : sessionStorage).setItem(k,v); } catch(e){} } };
+
+  // A/B test: sticky 50/50 assignment, ?v=a or ?v=b forces a version for previews
+  let variant = 'a';
+  if (CONFIG.abTest) {
+    const forced = (qs.get('v') || '').toLowerCase();
+    variant = (forced === 'a' || forced === 'b') ? forced : (store.get('s179_ab') || (Math.random() < 0.5 ? 'a' : 'b'));
+    store.set('s179_ab', variant, true);
+    if (variant === 'b') { document.body.classList.add('ab-b'); $('heroRight').appendChild($('quote')); }
+  }
+  const track = (event, params = {}) => window.dataLayer.push(Object.assign({event, ab_variant: variant}, params));
+  track('ab_assign');
+
+  // UTM + gclid kept for the session
+  ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid'].forEach(k => {
+    let v = qs.get(k); if (v) store.set(k, v); else v = store.get(k);
+    if (v) document.querySelector(`[name="${k}"]`).value = v;
+  });
+  document.querySelector('[name="ab_variant"]').value = variant;
+
+  // Deadline countdown
+  const days = Math.ceil((CONFIG.deadline - new Date()) / 864e5);
+  if (days > 0) { $('daysLeft').textContent = days === 1 ? 'Last day' : days + ' days'; $('deadline').hidden = false; if (days === 1) $('deadline').lastChild.textContent = ' to put a work truck in service for 2026 tax savings'; }
+
+  if (DEMO) { $('demoBar').hidden = false; $('demoTag').hidden = false; }
+
+  // Reviews (only real, approved reviews)
+  if (CONFIG.reviews.length) {
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    $('rvList').innerHTML = CONFIG.reviews.map(r => `<figure><div class="stars" aria-label="${r.rating || 5} out of 5 stars">${'★'.repeat(r.rating || 5)}</div><blockquote>${esc(r.text)}</blockquote><figcaption>${esc(r.name)}, Google review</figcaption></figure>`).join('');
+    $('reviews').hidden = false;
+  }
+
+  document.addEventListener('click', ev => { const t = ev.target.closest('[data-track]'); if (t) track(t.dataset.track, {location: t.dataset.loc}); });
+
+  // Savings calculator
+  const cP = $('cPrice');
+  const money = n => '$' + Math.round(n).toLocaleString('en-US');
+  const price = () => Math.min(Math.max(+cP.value.replace(/[^0-9.]/g, '') || 0, 0), 5000000);
+  const rate = () => +document.querySelector('input[name="rate"]:checked').value;
+  let calcTracked = false;
+  const calc = () => { const p = price(), r = rate(); $('cSave').textContent = money(p * r); $('cNet').textContent = money(p * (1 - r)); };
+  const used = () => { calc(); if (!calcTracked) { calcTracked = true; track('calculator_use'); } };
+  cP.addEventListener('input', used);
+  cP.addEventListener('blur', () => { cP.value = money(price()); });
+  document.querySelectorAll('input[name="rate"]').forEach(r => r.addEventListener('change', used));
+  calc();
+
+  // Quote form
+  const form = $('leadForm');
+  document.querySelectorAll('[data-interest]').forEach(b => b.addEventListener('click', () => {
+    const r = form.querySelector(`input[name="interest"][value="${b.dataset.interest}"]`); if (r) r.checked = true;
+    track('vehicle_interest_select', {vehicle_interest: b.dataset.interest, location: 'card'});
+    $('quote').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+    setTimeout(() => $('name').focus({preventScroll: true}), 450);
+  }));
+  form.querySelectorAll('input[name="interest"]').forEach(r => r.addEventListener('change', () => track('vehicle_interest_select', {vehicle_interest: r.value, location: 'form'})));
+  let started = false;
+  form.addEventListener('focusin', () => { if (!started) { started = true; track('form_start'); } });
+  const phone = $('phone');
+  phone.addEventListener('input', () => { const d = phone.value.replace(/\D/g, '').replace(/^1/, '').slice(0, 10); phone.value = d.length > 6 ? `(${d.slice(0,3)}) ${d.slice(3,6)}-${d.slice(6)}` : d.length > 3 ? `(${d.slice(0,3)}) ${d.slice(3)}` : d; });
+  const rules = { name: v => v.trim().length >= 2, email: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()), phone: v => v.replace(/\D/g, '').replace(/^1/, '').length === 10 };
+  const check = k => { const w = form.querySelector(`[data-f="${k}"]`), i = w.querySelector('input'), ok = rules[k](i.value); w.classList.toggle('bad', !ok); i.setAttribute('aria-invalid', String(!ok)); return ok; };
+  Object.keys(rules).forEach(k => { const i = $(k); i.addEventListener('blur', () => { if (i.value) check(k); }); i.addEventListener('input', () => { if (i.closest('.bad')) check(k); }); });
+  const showDone = live => {
+    $('doneName').textContent = $('name').value.trim().split(/\s+/)[0];
+    $('doneMsg').textContent = live ? 'Your request is with the Stevens Ford commercial team. Watch for a call or email soon, or call (203) 693-8374.' : 'Preview only: nothing was sent. When the page is live, this request goes to the commercial team in DriveCentric.';
+    $('formFields').style.display = 'none'; $('done').style.display = 'block'; $('done').focus();
+  };
+  form.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const bad = Object.keys(rules).filter(k => !check(k));
+    if (bad.length) { track('form_error', {fields: bad.join(',')}); $(bad[0]).focus(); return; }
+    const interest = form.querySelector('input[name="interest"]:checked').value;
+    $('ferr').hidden = true;
+    if (DEMO) { track('demo_form_complete', {vehicle_interest: interest}); showDone(false); return; }
+    const payload = Object.fromEntries(new FormData(form).entries()); payload.page = location.href;
+    const btn = $('submitBtn'); btn.disabled = true; $('submitLbl').textContent = 'Sending…';
+    try {
+      const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 15000);
+      const res = await fetch(CONFIG.endpoint, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload), signal: ctl.signal});
+      clearTimeout(to);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) throw new Error(data.error || 'http_' + res.status);
+      track('generate_lead', {vehicle_interest: interest, lead_source: CONFIG.leadSource, user_data: {email: payload.email.trim().toLowerCase(), phone_number: '+1' + payload.phone.replace(/\D/g, '').slice(-10)}});
+      if (CONFIG.adsSendTo && window.gtag) window.gtag('event', 'conversion', {send_to: CONFIG.adsSendTo});
+      showDone(true);
+    } catch (err) {
+      track('form_submit_failed', {reason: String(err.message || err)}); $('ferr').hidden = false;
+    } finally { btn.disabled = false; $('submitLbl').textContent = 'Get My Free Quote'; }
+  });
+}
+</script>
+</body>
+</html>
