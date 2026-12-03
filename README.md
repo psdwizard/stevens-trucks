@@ -20,7 +20,7 @@ The quote form also needs three secrets before leads reach DriveCentric: `DRIVEC
 
 1. **Host the site** at `trucks.stevensauto.com`. The folder is ready for Cloudflare Pages (steps below). To host it on your own server instead, serve `public/` as static files and port `functions/api/lead.js` + `lib/relay.js` to your stack. It's plain Fetch-API JavaScript and works as-is on Workers, Vercel or Netlify.
 2. **Connect the form to DriveCentric.** The form posts JSON to `/api/lead`. The handler validates it, builds an ADF/XML lead and emails it to the store's DriveCentric ADF intake address. Set `DRIVECENTRIC_ADF_EMAIL`, plus an email-sending service (`POSTMARK_TOKEN` and `FROM_EMAIL`, or swap in your own provider in `sendEmail()`). OCM will send the DriveCentric address separately.
-3. **Google Analytics: done.** Both pages load the GA4 tag **G-FCK1TRLEKM** and send their events to GA4 directly. Don't also send the same events through Google Tag Manager, or they'll be counted twice.
+3. **Google Analytics: done.** Both pages report to the GA4 property **G-FCK1TRLEKM** (through Stevens' Google tag GT-KDD6BGZV, as on stevensauto.com) and send their events to GA4 directly. Don't also send the same events through Google Tag Manager, or they'll be counted twice.
 
 
 This folder is one Cloudflare Pages project. It contains:
