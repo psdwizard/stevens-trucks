@@ -4,12 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2RL7PQ34BF"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-2RL7PQ34BF');
+  gtag('config', 'G-FCK1TRLEKM');
+  // Not loaded on localhost, so test visits stay out of Stevens' Analytics and Google Ads
+  if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-FCK1TRLEKM';
+    document.head.appendChild(s);
+  }
 </script>
 <title>Section 179 Work Trucks &amp; Vans | Stevens Ford, Milford CT</title>
 <meta name="description" content="Get a free quote on a new Ford Super Duty or Transit from Stevens Ford in Milford, CT. Eligible business vehicles over 6,000 lbs in service by December 31 may be written off this year.">
@@ -440,7 +446,15 @@ footer a{color:#fff}
     store.set('s179_ab', variant, true);
     if (variant === 'b') { document.body.classList.add('ab-b'); $('heroRight').appendChild($('quote')); }
   }
-  const track = (event, params = {}) => window.dataLayer.push(Object.assign({event, ab_variant: variant}, params));
+  const track = (event, params = {}) => {
+    window.dataLayer.push(Object.assign({event, ab_variant: variant}, params));
+    // gtag.js ignores plain dataLayer events, so send them to GA4 here. Contact details (user_data) are never sent.
+    // GA4 records form_start by itself.
+    if (window.gtag && event !== 'ab_assign' && event !== 'form_start') {
+      const {user_data, ...safe} = params;
+      window.gtag('event', event, {ab_variant: variant, ...safe});
+    }
+  };
   track('ab_assign');
 
   // UTM + gclid kept for the session
@@ -523,5 +537,11 @@ footer a{color:#fff}
   });
 }
 </script>
+<!-- TxtStevens widget, same version as stevensauto.com -->
+<style>
+body #sa-txt,body #sa-txt *{font-family:Jost,Arial,sans-serif}
+@media(max-width:600px){body #sa-txt{bottom:calc(84px + env(safe-area-inset-bottom, 0px))}} /* above the fixed Quote/Call/Text bar */
+</style>
+<script async src="https://cdn.jsdelivr.net/gh/psdwizard/txtstevens-widget@v1.7.2/txtstevens-widget.js"></script>
 </body>
 </html>

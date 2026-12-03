@@ -4,12 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2RL7PQ34BF"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-2RL7PQ34BF');
+  gtag('config', 'G-FCK1TRLEKM');
+  // Not loaded on localhost, so test visits stay out of Stevens' Analytics and Google Ads
+  if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-FCK1TRLEKM';
+    document.head.appendChild(s);
+  }
 </script>
 <title>Commercial Financing | Ford Pro FinSimple | Stevens Ford, Milford CT</title>
 <meta name="description" content="Ford Pro FinSimple commercial financing at Stevens Ford in Milford, CT: Commercial Line of Credit, commercial installment financing and leasing for work trucks and vans.">
@@ -301,7 +307,17 @@ footer a{color:#fff}
 </div>
 <script>
 { window.dataLayer = window.dataLayer || [];
-  document.addEventListener('click', ev => { const t = ev.target.closest('[data-track]'); if (t) window.dataLayer.push({event: t.dataset.track, location: t.dataset.loc, page_type: 'financing'}); }); }
+  document.addEventListener('click', ev => { const t = ev.target.closest('[data-track]'); if (!t) return;
+    const params = {location: t.dataset.loc, page_type: 'financing'};
+    window.dataLayer.push({event: t.dataset.track, ...params});
+    if (window.gtag) window.gtag('event', t.dataset.track, params); // gtag.js ignores plain dataLayer events
+  }); }
 </script>
+<!-- TxtStevens widget, same version as stevensauto.com -->
+<style>
+body #sa-txt,body #sa-txt *{font-family:Jost,Arial,sans-serif}
+@media(max-width:600px){body #sa-txt{bottom:calc(84px + env(safe-area-inset-bottom, 0px))}} /* above the fixed Quote/Call/Text bar */
+</style>
+<script async src="https://cdn.jsdelivr.net/gh/psdwizard/txtstevens-widget@v1.7.2/txtstevens-widget.js"></script>
 </body>
 </html>

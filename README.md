@@ -4,7 +4,7 @@
 
 1. **Host the site** at `trucks.stevensauto.com`. The folder is ready for Cloudflare Pages (steps below). To host it on your own server instead, serve `public/` as static files and port `functions/api/lead.js` + `lib/relay.js` to your stack. It's plain Fetch-API JavaScript and works as-is on Workers, Vercel or Netlify.
 2. **Connect the form to DriveCentric.** The form posts JSON to `/api/lead`. The handler validates it, builds an ADF/XML lead and emails it to the store's DriveCentric ADF intake address. Set `DRIVECENTRIC_ADF_EMAIL`, plus an email-sending service (`POSTMARK_TOKEN` and `FROM_EMAIL`, or swap in your own provider in `sendEmail()`). OCM will send the DriveCentric address separately.
-3. **Install Google Analytics.** Add the standard GA4 `gtag.js` snippet to the `<head>` of both pages (`public/section-179/index.html` and `public/financing/index.html`), using Measurement ID **G-2RL7PQ34BF**. The pages already push all events to the dataLayer. OCM handles the GA4 key events, custom dimensions, conversions and testing once the tag is live.
+3. **Install Google Analytics.** Add the standard GA4 `gtag.js` snippet to the `<head>` of both pages (`public/section-179/index.html` and `public/financing/index.html`), using Measurement ID **G-FCK1TRLEKM**. The pages already push all events to the dataLayer. OCM handles the GA4 key events, custom dimensions, conversions and testing once the tag is live.
 
 
 This folder is one Cloudflare Pages project. It contains:
@@ -57,7 +57,7 @@ Adding the domain in Cloudflare first, before the DNS record goes in, avoids cer
 
 ## 5. Tracking
 
-- Install GA4 with Measurement ID **G-2RL7PQ34BF** on both pages (see the quick start, step 3).
+- Install GA4 with Measurement ID **G-FCK1TRLEKM** on both pages (see the quick start, step 3).
 - Events already pushed to the dataLayer: `cta_click`, `call_click`, `text_click`, `inventory_click`, `vehicle_interest_select`, `form_start`, `form_error`, `calculator_use`, `generate_lead` (only after `/api/lead` confirms the lead was sent) and `form_submit_failed`. Each carries `ab_variant`.
 - QR traffic arrives tagged `utm_source=tv|social`, `utm_medium=qr`, `utm_campaign=s179_fall_2026`. The same tags are written into each DriveCentric lead.
 
