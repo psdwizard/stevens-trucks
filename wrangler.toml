@@ -8,4 +8,4 @@ PROVIDER_NAME = "OCM Digital - Section 179 LP"
 VENDOR_NAME = "Stevens Ford"
 
 # Secrets: npx wrangler pages secret put NAME --project-name stevens-trucks
-# DRIVECENTRIC_ADF_EMAIL, POSTMARK_TOKEN, FROM_EMAIL, NOTIFY_EMAIL (optional)
+# DRIVECENTRIC_ADF_EMAIL, RESEND_API_KEY, FROM_EMAIL, NOTIFY_EMAIL (optional)

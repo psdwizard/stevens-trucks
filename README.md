@@ -14,12 +14,12 @@ npx wrangler pages deploy public --project-name PROJECT_NAME --branch main
 
 Use the project's own production branch if it isn't `main`.
 
-The quote form also needs three secrets before leads reach DriveCentric: `DRIVECENTRIC_ADF_EMAIL`, `POSTMARK_TOKEN` and `FROM_EMAIL`. Set them as shown in section 3, then deploy again.
+The quote form also needs three secrets before leads reach DriveCentric: `DRIVECENTRIC_ADF_EMAIL`, `RESEND_API_KEY` and `FROM_EMAIL`. Set them as shown in section 3, then deploy again.
 
 ## Quick start (what we need set up)
 
 1. **Host the site** at `trucks.stevensauto.com`. The folder is ready for Cloudflare Pages (steps below). To host it on your own server instead, serve `public/` as static files and port `functions/api/lead.js` + `lib/relay.js` to your stack. It's plain Fetch-API JavaScript and works as-is on Workers, Vercel or Netlify.
-2. **Connect the form to DriveCentric.** The form posts JSON to `/api/lead`. The handler validates it, builds an ADF/XML lead and emails it to the store's DriveCentric ADF intake address. Set `DRIVECENTRIC_ADF_EMAIL`, plus an email-sending service (`POSTMARK_TOKEN` and `FROM_EMAIL`, or swap in your own provider in `sendEmail()`). OCM will send the DriveCentric address separately.
+2. **Connect the form to DriveCentric.** The form posts JSON to `/api/lead`. The handler validates it, builds an ADF/XML lead and emails it to the store's DriveCentric ADF intake address. Set `DRIVECENTRIC_ADF_EMAIL`, plus an email-sending service (`RESEND_API_KEY` and `FROM_EMAIL`, or swap in your own provider in `sendEmail()`). OCM will send the DriveCentric address separately.
 3. **Google Analytics: done.** Both pages report to the GA4 property **G-FCK1TRLEKM** (through Stevens' Google tag GT-KDD6BGZV, as on stevensauto.com) and send their events to GA4 directly. Don't also send the same events through Google Tag Manager, or they'll be counted twice.
 
 
@@ -27,13 +27,13 @@ This folder is one Cloudflare Pages project. It contains:
 
 - `public/section-179/`: the landing page, with review notes and demo labels removed. The form posts to `/api/lead`.
 - `public/_redirects`: short links for the QR codes (`/tv` and `/social`). They redirect to the page with tracking tags attached.
-- `functions/api/lead.js` + `lib/relay.js`: the form handler. It sends each lead into DriveCentric as an ADF/XML email through Postmark.
+- `functions/api/lead.js` + `lib/relay.js`: the form handler. It sends each lead into DriveCentric as an ADF/XML email through Resend.
 - `assets/`: QR codes and video end cards.
 
 ## 1. Accounts (if hosting on Cloudflare)
 
 - **Cloudflare:** a free account.
-- **Email sending:** the form handler uses Postmark by default (verify a sender address on a domain you control). To use another provider, replace the `sendEmail()` function in `lib/relay.js`.
+- **Email sending:** the form handler uses Resend (verify a sender address on a domain you control). To use another provider, replace the `sendEmail()` function in `lib/relay.js`.
 
 ## 2. Deploy
 
@@ -51,7 +51,7 @@ Note the `*.pages.dev` address the deploy prints. It's normally `stevens-trucks.
 
 ```bash
 wrangler pages secret put DRIVECENTRIC_ADF_EMAIL --project-name stevens-trucks
-wrangler pages secret put POSTMARK_TOKEN --project-name stevens-trucks
+wrangler pages secret put RESEND_API_KEY --project-name stevens-trucks
 wrangler pages secret put FROM_EMAIL --project-name stevens-trucks
 wrangler pages secret put NOTIFY_EMAIL --project-name stevens-trucks   # optional copy to sales manager
 ```
