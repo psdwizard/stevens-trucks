@@ -3,3 +3,4 @@ dev/outbox/
 .wrangler/
 node_modules/
 .claude/
+.netlify/
